@@ -109,7 +109,7 @@ Para las subespecies humanas conocidas como "autónomos" y
 la cosa se complica aún más. Para ellos, la relación con el patrón 
 se enmascara en una relación cliente-proveedor, dinamitando cualquier 
 posibilidad de reivindicación sindical clásica. Aunque para el 
-neoliberalismo y [para Risto Mejide](http://maldekstrakolono.net/2013/05/23/respuesta-al-vendedor-de-cancamusa-risto-mejide/) 
+neoliberalismo y para Risto Mejide 
 los autónomos representan la encarnación de la Idea, el proto-Dios, 
 el ser humano en su estadio más evolucionado.
 

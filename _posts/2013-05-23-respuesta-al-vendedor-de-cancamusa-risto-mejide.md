@@ -2,6 +2,7 @@
 layout: post
 title: Respuesta al vendedor de cancamusa Risto Mejide
 type: minor
+published: false
 categories:
 - política
 tags:

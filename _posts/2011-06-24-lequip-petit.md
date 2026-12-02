@@ -2,7 +2,7 @@
 layout: post
 title: L'equip petit
 type: minor
-published: true
+published: false
 status: publish
 categories:
 - cine
