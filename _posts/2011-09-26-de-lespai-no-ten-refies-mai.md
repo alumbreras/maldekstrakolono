@@ -1,7 +1,7 @@
 ---
 layout: post
 title: De l'espai no te'n refies mai
-type: minor
+type: recorte
 categories:
 - música
 - política
