@@ -1,6 +1,6 @@
 ---
 layout: post
-title: De encuestas y Albert Rivera, el "terror" de las nenas
+title: De encuestas y Albert Rivera
 date: 2011-06-30 17:33:51.000000000 +02:00
 type: articulo
 categories:
