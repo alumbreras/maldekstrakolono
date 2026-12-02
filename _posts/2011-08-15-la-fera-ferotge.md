@@ -64,5 +64,5 @@ no ha passat res de nou,<br />
 tot és normal i "maco"<br />
 i el poble resta en pau</p>
 <p style="text-align: center;"><em>(Ovidi Montllor, "La fera ferotge")</em></p>
-<p style="text-align: center;"><em>[youtube]http://www.youtube.com/watch?v=osvATBFJhns[/youtube]<br />
+<p style="text-align: center;"><em><a href="https://www.youtube.com/watch?v=osvATBFJhns">Ver el vídeo en YouTube</a><br />
 </em></p>

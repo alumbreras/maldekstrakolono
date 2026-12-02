@@ -37,7 +37,7 @@ temas: [movimientos]
 * Complicidad con los trabajadores<br />
 * Buen rollo.</p></blockquote>
 <p>Agitar pacíficamente durante unas horas y servir en caliente. El resultado lo podéis ver en este vídeo. Bona cuina!</p>
-<p>[youtube]http://www.youtube.com/watch?v=vmHg8TKkerY[/youtube]</p>
+<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/vmHg8TKkerY" title="Vídeo de YouTube" frameborder="0" loading="lazy" allowfullscreen></iframe></p>
 <p>Más info en:<br />
 <a href="http://capcaptancat.wordpress.com/"> http://capcaptancat.wordpress.com/</a><br />
 <a href="http://inflexio.wordpress.com/"> http://inflexio.wordpress.com/</a></p>

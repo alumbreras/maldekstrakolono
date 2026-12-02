@@ -11,4 +11,4 @@ tags:
 - Giorgio Gaber
 temas: [cultura, marxismo]
 ---
-<p style="text-align: center;">[youtube]http://www.youtube.com/watch?v=REfik0g6LLw[/youtube]</p>
+<p style="text-align: center;"><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/REfik0g6LLw" title="Vídeo de YouTube" frameborder="0" loading="lazy" allowfullscreen></iframe></p>

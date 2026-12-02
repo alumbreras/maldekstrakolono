@@ -21,4 +21,4 @@ la dimensión humana de la sociedad a la que tantos aspiramos.</p>
 
 <p>Por eso no hay un texto mejor para una campaña de Izquierda Unida que 
 un <a href="http://carlos-santiago.lacoctelera.net/post/2006/03/18/-abracadabra-eduardo-galeano">texto de Galeano</a>.</p>
-<p style="text-align: center;">[youtube]http://www.youtube.com/watch?v=teFzsNIxSRo[/youtube]</p>
+<p style="text-align: center;"><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/teFzsNIxSRo" title="Vídeo de YouTube" frameborder="0" loading="lazy" allowfullscreen></iframe></p>

@@ -13,5 +13,5 @@ tags:
 temas: [catalunya, movimientos]
 ---
 <p>L'Ester no esperava que una manifestació pacífica durant la vaga general del 14-N li costés, literalment, un ull de la cara.  Però Felip Puig continua assegurant que a la manifestació no va haver cap càrrega policial ni es van disparar bales de goma.</p>
-<p style="text-align: center;">[youtube]https://www.youtube.com/watch?v=ksm7f3ey1bc[/youtube]</p>
+<p style="text-align: center;"><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ksm7f3ey1bc" title="Vídeo de YouTube" frameborder="0" loading="lazy" allowfullscreen></iframe></p>
 <p style="text-align: center;">&nbsp;</p>

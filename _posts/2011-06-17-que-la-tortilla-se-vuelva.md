@@ -29,4 +29,4 @@ le roban al pobre obrero.</p>
 que la tortilla se vuelva<br />
 que los pobres coman pan<br />
 y los ricos mierda, mierda</p>
-<p style="text-align: center;">[youtube]http://www.youtube.com/watch?v=3_UAQfOP6wc[/youtube]</p>
+<p style="text-align: center;"><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/3_UAQfOP6wc" title="Vídeo de YouTube" frameborder="0" loading="lazy" allowfullscreen></iframe></p>

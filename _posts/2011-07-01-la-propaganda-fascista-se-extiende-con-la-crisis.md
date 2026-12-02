@@ -9,7 +9,7 @@ categories:
 temas: [extrema-derecha]
 ---
 <p>En tiempos de crisis hay ciertos discursos que se propagan como el cólera. Mirad el siguiente vídeo de un ciudadano cabreado:</p>
-<p style="text-align: center;">[youtube]http://www.youtube.com/watch?v=NxC9gP87y-o[/youtube]</p>
+<p style="text-align: center;"><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/NxC9gP87y-o" title="Vídeo de YouTube" frameborder="0" loading="lazy" allowfullscreen></iframe></p>
 <blockquote><p>- "Nos roban con impuestos y nos imponen sus lenguas, usos y costumbres"<br />
 - "En España se tiene que estudiar en español"<br />
 - "Un extremeño no puede trabajar de funcionario en Catalunya"<br />

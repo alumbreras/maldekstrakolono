@@ -16,4 +16,4 @@ temas: [movimientos, izquierda]
 <p>Volem una efectiva sobirania popular!</p>
 <p>En aquesta lluita els companys i companyes de Plaça Catalunya, així com tota la ciutadania indignada,  trobaran els homes i dones d’aquest Partit treballant al seu costat.</p></blockquote>
 <p>(<strong>Nota</strong>: hoy jueves a las 22:30 asamblea del 15M en Plaza Catalunya)</p>
-<p style="text-align: center;">[youtube]http://www.youtube.com/watch?v=3yQxixRBCls[/youtube]</p>
+<p style="text-align: center;"><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/3yQxixRBCls" title="Vídeo de YouTube" frameborder="0" loading="lazy" allowfullscreen></iframe></p>

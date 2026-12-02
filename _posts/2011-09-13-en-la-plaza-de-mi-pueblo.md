@@ -25,4 +25,4 @@ trabajando en el arado?</p>
 con mi arado escribo yo<br />
 páginas sobre la tierra<br />
 de miseria y de sudor.</p>
-<p style="text-align: center;">[youtube]http://www.youtube.com/watch?v=mbyWqxhX9qA[/youtube]</p>
+<p style="text-align: center;"><span class="lost-image">[vídeo perdido: ya no está en YouTube]</span></p>

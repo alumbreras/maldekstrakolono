@@ -101,4 +101,4 @@ que la palla va cara!<br />
 Segueu arran!</p>
 <p style="text-align: center;">&nbsp;</p>
 <p>* Ignoro si es también el himno del PSC, CDC, UDC. Supongo que sí lo es del MDT y ERC entre otros.</p>
-<p style="text-align: center;">[youtube]http://www.youtube.com/watch?v=0h49GPA7C7M[/youtube]</p>
+<p style="text-align: center;"><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/0h49GPA7C7M" title="Vídeo de YouTube" frameborder="0" loading="lazy" allowfullscreen></iframe></p>

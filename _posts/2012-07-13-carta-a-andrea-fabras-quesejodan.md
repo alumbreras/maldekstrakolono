@@ -8,7 +8,7 @@ tags:
 - "#quesejodan PP"
 temas: [estado-espanol]
 ---
-<p style="text-align: center;">[youtube]http://www.youtube.com/watch?v=ddjQ12-zHF8[/youtube]</p>
+<p style="text-align: center;"><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ddjQ12-zHF8" title="Vídeo de YouTube" frameborder="0" loading="lazy" allowfullscreen></iframe></p>
 <p style="text-align: left;"><span style="text-align: left;">Mi señor padre ya le ha mandado su opinión:</span></p>
 <blockquote><p><strong>Distinguida diputada:</strong></p>
 <p><strong> </strong><strong></strong>Toda España está emocionada después de ver las imágenes en las que se refleja la tremenda alegría y la gran emoción que produce en todos los diputados del PP y especialmente en su persona aprobar las medidas que oprimen y pisotean la vida los derechos del pueblo español.</p>

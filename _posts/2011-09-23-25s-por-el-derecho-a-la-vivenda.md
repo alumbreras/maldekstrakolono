@@ -21,4 +21,4 @@ El desahucio se evitó gracias a una cincuentena de compañeros que
 formamos el piquete y la señora -una profesional como la copa de un pino: 
 de esas que cada mañana dejan la ética en casa-, tuvo que volverse en taxi 
 entre abucheos:</p>
-<p style="text-align: center;">[youtube]http://www.youtube.com/watch?v=6CU2f0J7vqI[/youtube]</p>
+<p style="text-align: center;"><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/6CU2f0J7vqI" title="Vídeo de YouTube" frameborder="0" loading="lazy" allowfullscreen></iframe></p>

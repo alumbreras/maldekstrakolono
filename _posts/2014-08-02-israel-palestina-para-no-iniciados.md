@@ -60,7 +60,7 @@ algunos periodistas... y el ridículo al que se exponen cuando se
 encuentran delante a dos dedos de frente (subtítulos en castellano 
 disponibles abajo a la derecha).
 
-[youtube]https://www.youtube.com/watch?v=m3nLZfm9f0Q[/youtube]  
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/m3nLZfm9f0Q" title="Vídeo de YouTube" frameborder="0" loading="lazy" allowfullscreen></iframe>  
 
 ### **4. Dos libros.**
 

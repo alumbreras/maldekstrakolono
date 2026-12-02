@@ -17,8 +17,8 @@ temas: [estado-espanol]
 <p>Aparte de esas consideraciones técnicas, ¿tiene algo que ver la renuncia al déficit con posiciones de derecha o izquierda? Tiene que ver desde luego con la concepción del rol y la dimensión de la acción pública. <strong>Si no se pueden financiar inversiones con deuda, el gasto de inversión entrará en conflicto con el gasto corriente, es decir, redistribución y servicios públicos, y este tenderá a reducirse</strong>. La alternativa sería subir la recaudación fiscal. Desde luego que habrá que hacerlo porque los gobiernos se han acostumbrado a pedir prestado el capital a los que lo tienen en vez de exigirles un mayor esfuerzo tributario.</p>
 <p>Algunos desde la izquierda ven en esa restricción la oportunidad de un rearme fiscal, pero ese dudoso rearme fiscal seguiría sin darle al Presupuesto su capacidad de actuar de forma compensatoria en las fases bajas del ciclo. Un instrumento que debe usarse con inteligencia y mesura, pero al que no se debería renunciar constitucionalmente.</p></blockquote>
 <p>Un excelente vídeo que nos traen los compañeros de la comisión de economía de <strong>Acampada Sol</strong>:</p>
-<p style="text-align: center;">[youtube]http://www.youtube.com/watch?v=4jbWqAjrBRM[/youtube]</p>
+<p style="text-align: center;"><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/4jbWqAjrBRM" title="Vídeo de YouTube" frameborder="0" loading="lazy" allowfullscreen></iframe></p>
 <p style="text-align: left;">Un discurso de <strong>Iñaki Gabilondo</strong> que, hace años, sería un discurso socialdemócrata. Hoy se acerca a lo antisistema:</p>
-<p style="text-align: center;">[youtube]http://www.youtube.com/watch?v=CksUR9ZRYfg[/youtube]</p>
+<p style="text-align: center;"><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/CksUR9ZRYfg" title="Vídeo de YouTube" frameborder="0" loading="lazy" allowfullscreen></iframe></p>
 <p>Y para terminar un comunista con dignidad:</p>
-<p style="text-align: center;">[youtube]http://www.youtube.com/watch?v=B0K0arXx03o[/youtube]</p>
+<p style="text-align: center;"><span class="lost-image">[vídeo perdido: ya no está en YouTube]</span></p>

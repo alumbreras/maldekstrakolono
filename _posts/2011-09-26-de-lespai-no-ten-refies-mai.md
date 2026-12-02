@@ -39,4 +39,4 @@ No s'ha posat nerviós.<br />
 I més d'un a pensat:<br />
 <em>Home, si paguen millor...</em></p>
 <p style="text-align: left;"><em>(Ovidi Montllor)</em></p>
-<p style="text-align: center;">[youtube]http://www.youtube.com/watch?v=tOO33R2UGLU[/youtube]</p>
+<p style="text-align: center;"><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/tOO33R2UGLU" title="Vídeo de YouTube" frameborder="0" loading="lazy" allowfullscreen></iframe></p>
