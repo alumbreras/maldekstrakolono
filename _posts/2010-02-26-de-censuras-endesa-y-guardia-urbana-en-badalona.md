@@ -15,8 +15,7 @@ tags:
 temas: [badalona]
 ---
 <p><strong>Beneficio de FECSA-Endesa en 2009:</strong> 7.000.000.000 €<br />
-<strong>Subida de precios de la luz para 2010:</strong> 4%<br />
-<strong>Incremento de beneficio por la subida de las tarifas:</strong> un huevo (fuente: elaboración propia).</p>
+<strong>Subida de precios de la luz para 2010:</strong> 4%</p>
 <p><strong>Coche:</strong> 15.000 €<br />
 <strong>Altavoz:</strong> 20€<br />
 <strong>Informar en el barrio sobre una acción de protesta ciudadana:</strong>180 €<br />

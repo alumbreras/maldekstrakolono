@@ -3,6 +3,7 @@ layout: post
 title: 'Mala hierba nunca muere: 7a Asamblea de EUiA Badalona'
 date: 2010-02-03 00:26:54.000000000 +01:00
 type: minor
+published: false
 categories:
 - badalona
 - política
