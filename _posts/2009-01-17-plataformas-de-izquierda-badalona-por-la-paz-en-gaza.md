@@ -3,7 +3,7 @@ layout: post
 title: 'Plataformas de izquierda: Badalona por la paz en Gaza'
 date: 2009-01-17 17:39:00.000000000 +01:00
 type: minor
-published: true
+published: false
 status: publish
 categories:
 - badalona
