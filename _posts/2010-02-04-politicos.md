@@ -3,6 +3,8 @@ layout: post
 title: Políticos
 date: 2010-02-04 17:37:47.000000000 +01:00
 type: recorte
+autor: "Fernando Savater"
+fuente: "Ética y ciudadanía"
 categories:
 - filosofía
 - política

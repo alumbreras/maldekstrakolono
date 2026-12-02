@@ -3,6 +3,9 @@ layout: post
 title: Qui paga mana
 date: 2010-01-23 23:49:18.000000000 +01:00
 type: recorte
+autor: "Vicent Martínez"
+obra: "Qui paga mana: la solidaritat obrera i la professionalitat"
+fuente: "Catalunya (revista de la CGT), diciembre 2009"
 categories:
 - política
 tags:

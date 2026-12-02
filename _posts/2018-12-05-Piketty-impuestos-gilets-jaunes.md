@@ -5,6 +5,8 @@ summary: 'Declaraciones de Thomas Piketty '
 thumbnail: thumbnail-gilet.png
 category: política
 type: recorte
+autor: "Thomas Piketty"
+fuente: "entrevista en vídeo, diciembre 2018"
 temas: [francia]
 ---
 

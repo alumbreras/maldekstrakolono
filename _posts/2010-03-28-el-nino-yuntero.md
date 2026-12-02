@@ -3,6 +3,8 @@ layout: post
 title: El niño yuntero
 date: 2010-03-28 13:00:54.000000000 +02:00
 type: recorte
+autor: "Miguel Hernández"
+fuente: "Viento del pueblo, 1937"
 categories:
 - política
 tags:

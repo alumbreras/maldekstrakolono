@@ -214,13 +214,20 @@ ul.posts {
 	font-size: 80%;
   }
 
-  ul.posts .author {
-	color: #808080	;
-	font-size: 90%;
+  /* Recortes list: Author · Title · Publication */
+  ul.posts .cita {
+	font-family: 'Source Serif 4', Times, serif;
   }
-  
+
+  ul.posts .author {
+	color: #555;
+	font-weight: normal;
+	font-size: 1.05em;
+  }
+
   ul.posts .publication {
-	font-size: 90%;
+	color: #808080;
+	font-size: 0.95em;
   }
   
 /**********/
@@ -556,6 +563,23 @@ blockquote {
 
 .recorte-label {
   text-align: center;
+}
+
+/* Recortes: author · original title · publication, under the post date */
+.recorte-cita {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 0.2em;
+}
+
+.recorte-cita .recorte-autor {
+  font-variant: small-caps;
+  letter-spacing: 0.03em;
+}
+
+.recorte-cita a {
+  color: #555;
 }
 
 .recorte-label a {

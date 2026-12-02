@@ -2,6 +2,8 @@
 layout: post
 title: 'Lucha de clases: reinventar la huelga para que sea política'
 type: recorte
+autor: "Juan Carlos Monedero"
+fuente: "vídeo, marzo 2012"
 categories:
 - política
 tags:

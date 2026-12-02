@@ -3,6 +3,8 @@ layout: post
 title: 'Manifest pel dret a l''existència: vaga del 99%'
 date: 2012-03-15 21:21:20.000000000 +01:00
 type: manifiesto
+autor: "Vaga del 99%"
+fuente: "manifiesto, marzo 2012"
 published: true
 status: publish
 categories:

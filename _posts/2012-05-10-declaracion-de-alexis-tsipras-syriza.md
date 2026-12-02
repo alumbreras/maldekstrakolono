@@ -2,6 +2,8 @@
 layout: post
 title: Declaración de Alexis Tsipras (Syriza)
 type: manifiesto
+autor: "Alexis Tsipras (Syriza)"
+fuente: "comunicado, mayo 2012"
 categories:
 - política
 tags:

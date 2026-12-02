@@ -3,6 +3,8 @@ layout: post
 title: 'Diálogos montalbanianos: Carvalho y Paco Leveder sobre el asesinato de...
   ¿Carrillo?'
 type: recorte
+autor: "Manuel Vázquez Montalbán"
+fuente: "Asesinato en el Comité Central, 1981"
 category: política
 redirect_from: /2012/05/21/dialogos-montalbanianos-carvalho-y-paco-leveder-sobre-el-asesinato-de-¿carrillo/
 temas: [izquierda, cultura]

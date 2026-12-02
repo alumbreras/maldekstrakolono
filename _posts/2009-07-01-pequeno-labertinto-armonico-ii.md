@@ -3,6 +3,8 @@ layout: post
 title: Pequeño Labertinto Armónico (II)
 date: 2009-07-01 05:00:00.000000000 +02:00
 type: recorte
+autor: "Douglas R. Hofstadter"
+fuente: "Gödel, Escher, Bach: un Eterno y Grácil Bucle"
 published: true
 status: publish
 categories:

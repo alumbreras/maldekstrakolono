@@ -3,6 +3,10 @@ layout: post
 title: '15M: del movimiento a la organización'
 date: 2011-05-25 19:25:10.000000000 +02:00
 type: recorte
+autor: "Manuel Delgado"
+obra: "El peligro ciudadanista"
+fuente: "El cor de les aparences (blog), mayo 2011"
+fuente_url: "http://manueldelgadoruiz.blogspot.com/2011/05/el-peligro-ciudadanista-intervencion-en.html"
 categories:
 - política
 redirect_from: /maldekstrakolono/política/2011/05/25/del-movimiento-a-la-organizacion.html

@@ -3,6 +3,9 @@ layout: post
 title: Hacia una nueva cultura de la Salud
 date: 2011-11-27 16:19:55.000000000 +01:00
 type: recorte
+autor: "Toni Barbarà"
+obra: "En defensa y desarrollo del Sistema Nacional de Salud"
+fuente: "Mundo Obrero, noviembre 2011"
 categories:
 - política
 tags:
@@ -15,11 +18,6 @@ tags:
 - Toni Barbarà
 temas: [estado-espanol]
 ---
-<p style="text-align: justify;"><strong>Título</strong>: En defensa y desarrollo del Sistema Nacional de Salud<br />
-<strong>Autor</strong>: <a href="http://persones.pcc.cat/2011/04/toni-barbara.html">Toni Barbarà</a> (médico y secretario de DEMPEUS per la Salut Pública)<br />
-<strong>Publicación</strong>: Mundo Obrero, noviembre 2011</p>
-<hr size="1" noshade="noshade" />
-<p>&nbsp;</p>
 <p>Definitivamente el gran capital financiero, bancario, especulador, ha decidido superar eufemismos y atacar sin pudor ni anestesia a los servicios públicos. Se trata de acelerar la vieja aspiración neoliberal de convertir en negocio todo aquello que fue Derecho (servicio) público. El pastel es inmenso y la situación de crisis es el mejor escenario posible que imaginaron y siempre propiciaron. El ataque se produce en todas sus líneas, incluyendo la batalla de la opinión pública. Con una  filosofía de fondo que, negando a la misma OMS en sus determinantes de salud (no confundir con sanidad) afirma, por boca de <strong>Boi Ruiz</strong>, el patrono de Salud de Cataluña, que "la salud depende de uno mismo, no del Estado", que "la salud es un bien privado" o que:</p>
 <blockquote>
 <p style="text-align: justify;">"no hay un derecho a la salud, porque ésta depende del código genético que tenga la persona, de sus antecedentes familiares y de sus hábitos"</p>

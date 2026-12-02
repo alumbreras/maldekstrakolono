@@ -3,6 +3,8 @@ layout: post
 title: Posicionament del PCC sobre el moviment del 15 de maig
 date: 2011-05-18 20:46:17.000000000 +02:00
 type: manifiesto
+autor: "Partit dels i les Comunistes de Catalunya"
+fuente: "comunicado, mayo 2011"
 categories:
 - política
 tags:

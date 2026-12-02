@@ -3,6 +3,9 @@ layout: post
 title: No hay pobres, sino perdedores
 date: 2012-05-10 18:48:00.000000000 +02:00
 type: recorte
+autor: "Nega (Los Chikos del Maíz)"
+fuente: "Twitlonger, mayo 2012"
+fuente_url: "http://www.twitlonger.com/show/hbtjip"
 categories:
 - política
 redirect_from: /maldekstrakolono/política/2012/05/10/no-hay-pobres-sino-perdedores.html

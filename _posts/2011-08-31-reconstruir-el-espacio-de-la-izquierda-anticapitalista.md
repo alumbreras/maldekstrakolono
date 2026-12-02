@@ -3,6 +3,10 @@ layout: post
 title: Reconstruir el espacio de la izquierda anticapitalista
 date: 2011-08-31 12:10:14.000000000 +02:00
 type: recorte
+autor: "Manuel Delgado"
+obra: "El 15M y la posibilidad de un Tea Party de la izquierda radical en el Estado español"
+fuente: "El cor de les aparences (blog), agosto 2011"
+fuente_url: "http://manueldelgadoruiz.blogspot.com/2011/08/el-15m-y-la-posibilidad-de-un-tea-party.html"
 categories:
 - política
 tags:

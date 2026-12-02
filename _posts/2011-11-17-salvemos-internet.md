@@ -2,7 +2,7 @@
 layout: post
 title: Salvemos Internet
 date: 2011-11-17 12:15:47.000000000 +01:00
-type: manifiesto
+type: articulo
 categories:
 - política
 tags:

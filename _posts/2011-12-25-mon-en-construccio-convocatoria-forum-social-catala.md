@@ -3,6 +3,8 @@ layout: post
 title: 'Món en construcció: convocatòria Fòrum Social Català'
 date: 2011-12-25 13:38:10.000000000 +01:00
 type: manifiesto
+autor: "Fòrum Social Català"
+fuente: "convocatoria, diciembre 2011"
 categories:
 - política
 tags:

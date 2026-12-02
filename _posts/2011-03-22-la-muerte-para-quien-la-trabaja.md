@@ -3,6 +3,8 @@ layout: post
 title: La muerte para quien la trabaja
 date: 2011-03-22 16:44:59.000000000 +01:00
 type: recorte
+autor: "Manuel Vázquez Montalbán"
+fuente: "El País, 26 de febrero de 1991"
 categories:
 - política
 tags:

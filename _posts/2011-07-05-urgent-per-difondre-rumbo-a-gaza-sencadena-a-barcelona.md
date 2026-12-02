@@ -3,6 +3,8 @@ layout: post
 title: "[URGENT - PER DIFONDRE]: Rumbo a Gaza s'encadena a Barcelona"
 date: 2011-07-05 13:48:40.000000000 +02:00
 type: manifiesto
+autor: "Rumbo a Gaza"
+fuente: "comunicado, julio 2011"
 categories:
 - política
 tags:

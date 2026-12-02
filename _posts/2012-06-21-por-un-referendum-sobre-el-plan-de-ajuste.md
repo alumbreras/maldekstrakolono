@@ -2,16 +2,14 @@
 layout: post
 title: Por un reférendum sobre el plan de ajuste
 type: manifiesto
+autor: "Partido Obrero Revolucionario (Cuarta Internacional)"
+obra: "¡Referéndum sobre el plan de ajuste YA! ¡No a un gobierno de unidad nacional!"
+fuente: "La Aurora, 20 de junio de 2012"
 categories:
 - política
 redirect_from: /maldekstrakolono/política/2012/06/21/por-un-referendum-sobre-el-plan-de-ajuste.html
 temas: [estado-espanol, izquierda]
 ---
-<p><strong>Título: </strong><em>¡Referéndum sobre el plan de ajuste YA! ¡No a un gobierno de unidad nacional!<br />
-</em><strong>Autor:</strong><em> <em><em>Partido Obrero Revolucionario (Cuarta Internacional).<a href="http://es.wikipedia.org/wiki/Josep_Fontana"></a></em><a href="http://es.wikipedia.org/wiki/Josep_Fontana"><br />
-</a></em></em><strong>Publicación<em>: </em></strong><em>La Aurora (20 de junio de 2012).</em></p>
-<hr size="1" noshade="noshade" />
-<p>&nbsp;</p>
 <p>Los resultados del rescate del sector financiero español, por el que tanto había presionado a la UE, según confesó Rajoy, saltan a la vista: prima de riesgo de 580 puntos, tasa de interés del bono a diez años por encima del 7%.</p>
 <p>Una vez más, a costa de todos los contribuyentes, se demuestra el sinsentido económico de las políticas de ajuste neoliberal del Gobierno del PP y de la Troika europea. La recesión se hace más profunda a causa de las mismas políticas que pretendían aliviarla. El paro aumenta, por encima de la increíble cifra del 24%, el 50% de los jóvenes están desempleados, la pobreza afecta a 1 de cada 4 niños…</p>
 <p>En seis meses, el Gobierno Rajoy ha erosionado completamente su mayoría parlamentaria. Los tres pilares de sus “reformas” se han quebrado ya: la contrarreforma laboral ha producido 400.000 parados más, la contrarreforma fiscal está hundiendo la educación, la sanidad y las autonomías; la contrarreforma financiera ha quebrado a más del 50% de la banca y cortado el crédito a familias y empresas. Las encuestas de opinión expresan un rechazo del presidente del gobierno del 75%, con una caída en la intención de voto del 9%.</p>

@@ -3,6 +3,8 @@ layout: post
 title: Pequeño Laberinto Armónico (I)
 date: 2009-06-27 16:00:00.000000000 +02:00
 type: recorte
+autor: "Douglas R. Hofstadter"
+fuente: "Gödel, Escher, Bach: un Eterno y Grácil Bucle"
 redirect_from: /2009/06/27/pequeno-laberinto-armonico-i/
 categories:
 - filosofía

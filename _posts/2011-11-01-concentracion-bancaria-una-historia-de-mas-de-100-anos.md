@@ -2,7 +2,7 @@
 layout: post
 title: 'Concentración bancaria: una historia de más de 100 años'
 date: 2011-11-01 01:49:11.000000000 +01:00
-type: recorte
+type: articulo
 published: true
 status: publish
 categories:

@@ -2,6 +2,8 @@
 layout: post
 title: De l'espai no te'n refies mai
 type: recorte
+autor: "Ovidi Montllor"
+fuente: "canción"
 categories:
 - música
 - política

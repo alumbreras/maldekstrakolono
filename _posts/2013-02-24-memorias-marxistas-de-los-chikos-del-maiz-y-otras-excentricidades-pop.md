@@ -2,6 +2,9 @@
 layout: post
 title: Memorias marxistas de Los Chikos del Maíz y otras excentricidades pop
 type: recorte
+autor: "Nega (Los Chikos del Maíz)"
+obra: "Memorias marxistas de Los Chikos del Maíz y otras excentricidades pop"
+fuente: "adelanto del libro, 2013"
 categories:
 - política
 

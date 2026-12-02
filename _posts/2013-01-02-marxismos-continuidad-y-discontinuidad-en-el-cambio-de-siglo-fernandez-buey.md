@@ -2,6 +2,8 @@
 layout: post
 title: 'Marxismos: continuidad y discontinuidad en el cambio de siglo (Fernández Buey)'
 type: recorte
+autor: "Francisco Fernández Buey"
+fuente: "Pasajes, n.º 16, 2005"
 categories:
 - política
 tags:
@@ -9,10 +11,6 @@ tags:
 - marxismo
 temas: [marxismo]
 ---
-<p><strong>Título</strong>: Marxismos: continuidad y discontinuidad en el cambio de siglo<br />
-<strong>Autor</strong>: <a href="http://es.wikipedia.org/wiki/Francisco_Fern%C3%A1ndez_Buey">Francisco Fernández Buey</a><br />
-<strong>Publicación</strong>: Pasajes (número 16, 2005)</p>
-<hr noshade="noshade" size="1" />
 <p style="text-align: center;">I</p>
 <p>La caída del muro de Berlín y la desaparición de la Unión Soviética, acontecimientos decisivos en la historia del mundo del siglo XX, han suscitado indudablemente algunos cambios de nota en la orientación de los marxismos durante la última década. Sin embargo, estos cambios parecen haber afectado más al estado de ánimo de los militantes de las organizaciones socialistas y comunistas que a los temas que se abordan desde un punto de vista marxista. Dicho con otras palabras: la relativa continuidad de los asuntos preferentemente tratados por autores que han seguido declarándose marxistas después de la desaparición del "socialismo real" guarda poca relación con el declive, evidente, de la perspectiva revolucionaria que durante más de un siglo inspiró a la mayoría de las organizaciones social-comunistas. El número de personas que desde 1990 votan opciones social-comunistas de inspiración marxista, sobre todo en Europa, ha descendido de forma tan notable como el número de intelectuales que en los últimos quince años siguen declarándose marxistas. A pesar de lo cual, un repaso detallado de la literatura marxista aparecida en revistas y editoriales durante esta fase muestra que apenas hay discontinuidad respecto de los temas que prioritariamente empezaron a abordarse ya al final de la década de los setenta del siglo XX.</p>
 <p>En este ensayo me propongo: 1º documentar la observación, que puede parecer paradójica, hecha en el párrafo anterior; 2º ofrecer una explicación argumentada de por qué, a pesar de la dimensión y la influencia mundial de los acontecimientos mencionados, hay más continuidad que discontinuidad entre los marxismos del cambio de siglo y los marxismos de la década de los setenta; y 3º apuntar, al hilo de esa argumentación, algunos de los temas, rasgos o características nuevas de los marxismos en el momento actual.</p>

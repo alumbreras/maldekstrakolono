@@ -2,6 +2,9 @@
 layout: post
 title: 'Josep Fontana: "Más allá de la crisis"'
 type: recorte
+autor: "Josep Fontana"
+obra: "Más allá de la crisis"
+fuente: "IV Jornadas de Debate sobre la Crisis, 2012"
 categories:
 - política
 redirect_from: 
@@ -10,9 +13,6 @@ redirect_from:
 temas: [marxismo]
 ---
 <p>Texto de una reciente <a href="http://deacmusac.es/la-gran-divergencia-josep-fontana-i-lazaro">conferencia</a> del historiador Josep Fontana. Que nadie me diga una palabra de la crisis sin habérselo leído antes. Imprescindible es poco.</p>
-<p><strong>Título: </strong><em>Más allá de la crisis.<br />
-</em><strong>Autor:</strong><em> <em><a href="http://es.wikipedia.org/wiki/Josep_Fontana">Josep Fontana</a></em><br />
-</em><strong>Publicación<em>: </em></strong><em>IV Jornadas de Debate sobre la Crisis 2012. Las crisis y la clase trabajadora: un análisis desde la historia.</em></p>
 <hr size="1" noshade="noshade" />
 <p>De lo que quisiera hablarles no es tanto de la crisis actual como de lo que está ocurriendo más allá de la crisis: de algo que se nos oculta tras su apariencia. Para explicarlo necesitaré empezar un tanto atrás en el tiempo.</p>
 <p>Nos educamos con una visión de la historia que hacía del progreso la base de una explicación global de la evolución humana. Primero en el terreno de la producción de bienes y riquezas: la humanidad había avanzado hasta la abundancia de los tiempos modernos a través de las etapas de la revolución neolítica y la revolución industrial. Después había venido la lucha por las libertades y por los derechos sociales, desde la Revolución francesa hasta la victoria sobre el fascismo en la Segunda guerra mundial, que permitió el asentamiento del estado de bienestar. No me estoy refiriendo a una visión sectaria de la izquierda, ni menos aun marxista, sino a algo tan respetable como lo que los anglosajones llaman la visión whig de la historia, según la cual, cito por la wikipedia, “se representa el pasado como una progresión inevitable hacia cada vez más libertad y más ilustración”.</p>

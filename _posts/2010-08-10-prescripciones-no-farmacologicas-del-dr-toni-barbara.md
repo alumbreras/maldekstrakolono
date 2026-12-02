@@ -3,6 +3,9 @@ layout: post
 title: Prescripciones no farmacológicas del Dr. Toni Barbarà
 date: 2010-08-10 16:05:29.000000000 +02:00
 type: recorte
+autor: "Toni Barbarà"
+fuente: "su blog, julio 2010"
+fuente_url: "http://bloclaratera.blogspot.com/2010/07/prescripciones-no-farmacologicas-0.html"
 published: true
 status: publish
 categories:

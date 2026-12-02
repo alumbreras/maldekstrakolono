@@ -3,6 +3,8 @@ layout: post
 title: "¿Qué significa ser de izquierdas?"
 date: 2011-11-14 12:13:32.000000000 +01:00
 type: recorte
+autor: "Santiago Alba Rico"
+fuente: "Le Monde Diplomatique, noviembre 2011"
 published: true
 status: publish
 categories:
@@ -18,10 +20,6 @@ tags:
 - Santiago Alba Rico
 temas: [marxismo, izquierda]
 ---
-<p><strong>Título: </strong><em>¿Qué significa ser de izquierdas?<br />
-</em><strong>Autor:</strong><em> Santiago Alba Rico.<br />
-</em><strong>Publicación<em>: </em></strong><em>Le Monde Diplomatique, noviembre 2011</em></p>
-<hr size="1" noshade="noshade" />
 <p><em style="text-align: -webkit-auto;">En el contexto de las elecciones del 20 de noviembre, y de la crisis global que estamos viviendo; mientras el capitalismo trata de restaurar su musculatura erosionada empobreciendo cada vez mas seres humanos; mientras una contrarrevolución amenaza las conquistas politicas y sociales de los dos ultimos siglos, en el des orden de un marco geopolítico que revienta por todas sus costuras; en el horizonte de un colapso energetico, ecologico y antropologico sin precedentes; en medio de esta crisis estructural, en fin, ¿qué significa ser de izquierdas?</em></p>
 <p>Para <strong>Inmanuel Kant</strong>, el filosofía ilustrado alemán, la diferencia entre la mano izquierda y la mano derecha era la revelación misma del espacio como un marco de oposiciones insuperables. Las dos manos pueden unirse -para aplaudir o rezar-, pero no sustituirse; están frente a frente, radicalmente reñidas, sin que ninguna operación lógica puede resolver esa contradicción espacial absoluta. No hay síntesis posible que pueda reconciliarlas; ninguna transformación del espíritu puede poner una en el lugar de la otra. Por mas que la giremos y la retorzamos, por mas vueltas que Ie demos sobre sí misma, la mano izquierda nunca podrá llegar a ser la mana derecha ni -al revés- la mana derecha convertirse, a fuerza de moverse, en la mano izquierda. Y es por ello por lo que esa diferencia constituye, todavía hoy, la regia primera de toda orientaci6n en el espacio.</p>
 <p>Trasladada al terreno politico. la orientaci6n parece mas complicada, sobre todo tras dos siglos de historia en los que traiciones, derrotas, guerras y propaganda conducen, a finales de la pasada centuria, a la victoria provisional del capitalismo más agresivo: "la muerte de las ideologías", en su version filosofica, o el amenazador "no hay alternativa" en la formulación thatcheriana.</p>

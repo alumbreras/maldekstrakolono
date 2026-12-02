@@ -2,6 +2,8 @@
 layout: post
 title: Lugares de olvido en Barcelona (I)
 type: recorte
+autor: "Manuel Delgado"
+fuente: "La ciudad mentirosa"
 published: true
 categories:
 - literatura

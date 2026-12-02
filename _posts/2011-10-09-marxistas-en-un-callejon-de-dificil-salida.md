@@ -3,6 +3,9 @@ layout: post
 title: Marxistas en un callejón de difícil salida
 date: 2011-10-09 16:43:51.000000000 +02:00
 type: recorte
+autor: "Antoni Puig Solé"
+fuente: "su blog, octubre 2011"
+fuente_url: "http://apuigsole.blogspot.com/2011/10/marxistas-en-un-callejon-de-dificil.html"
 published: true
 status: publish
 categories:

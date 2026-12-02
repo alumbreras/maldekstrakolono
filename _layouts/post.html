@@ -8,6 +8,7 @@ layout: default
 	   <img src="{{ site.baseurl }}/assets/img/{{page.image}}"  width="50%" class="center">
 	{% endif %}
 	{% if page.type == "recorte" or page.type == "manifiesto" %}
+	   {% if page.autor %}<p class="recorte-cita"><span class="recorte-autor">{{ page.autor }}</span>{% if page.obra %} · «{{ page.obra }}»{% endif %}{% if page.fuente %} · {% if page.fuente_url %}<a href="{{ page.fuente_url }}"><em>{{ page.fuente }}</em></a>{% else %}<em>{{ page.fuente }}</em>{% endif %}{% endif %}</p>{% endif %}
 	   <p class="recorte-label">Recorte: texto ajeno reproducido en el blog. <a href="{{ site.baseurl }}/recortes.html">Ver todos los recortes</a></p>
 	{% endif %}
 	{% if page.note %}

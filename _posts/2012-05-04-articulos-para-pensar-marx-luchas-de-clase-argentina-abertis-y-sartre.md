@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: 'Artículos para pensar: Marx, luchas de clase, Argentina, Abertis y Sartre'
 type: recorte

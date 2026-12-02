@@ -3,6 +3,8 @@ layout: post
 title: Lugares de olvido en Barcelona (II)
 date: 2011-07-29 22:57:51.000000000 +02:00
 type: recorte
+autor: "Manuel Delgado"
+fuente: "La ciudad mentirosa"
 categories:
 - política
 tags:

@@ -3,6 +3,8 @@ layout: post
 title: Todo el p*** siglo igual
 date: 2010-06-22 18:27:01.000000000 +02:00
 type: recorte
+autor: "Lenin"
+fuente: "El Estado y la revolución, 1917"
 categories:
 - política
 tags:

@@ -3,16 +3,15 @@ layout: post
 title: 'La batalla por el plusvalor: vinculación de salarios con productividad'
 date: 2012-02-15 17:25:23.000000000 +01:00
 type: recorte
+autor: "Francisco Navarro (Seminari d’Economia Crítica Taifa)"
+obra: "La nova estratègia del capital: vincular els salaris a la productivitat"
+fuente: "L’Accent, n.º 219, febrero 2012"
+fuente_url: "http://www.laccent.cat/index.php?option=com_content&view=article&id=1986%3Ala-nova-estrategia-del-capital-vincular-els-salaris-a-la-productivitat-&catid=58%3Aanalisi-economica&Itemid=94"
 categories:
 - política
 redirect_from: /maldekstrakolono/política/2012/02/15/la-batalla-por-el-plusvalor-vinculacion-de-salarios-con-productividad.html
 temas: [trabajo, marxismo]
 ---
-<p><strong>Título: </strong><em>La nova estratègia del capital: vincular els salaris a la productivitat.<br />
-</em><strong>Autor:</strong><em> <em>Francisco Navarro (seminari d’economia crítica Taifa)</em><br />
-</em><strong>Publicación<em>: </em></strong><em><a href="http://www.laccent.cat/index.php?option=com_content&amp;view=article&amp;id=1986%3Ala-nova-estrategia-del-capital-vincular-els-salaris-a-la-productivitat-&amp;catid=58%3Aanalisi-economica&amp;Itemid=94">L'accent</a>, febrer 2012 (número 219)</em></p>
-<hr size="1" noshade="noshade" />
-<p>&nbsp;</p>
 <p>A l’espiral insaciable de retallades de drets i benestar social cal sumar-hi ara una antiga proclama neoliberal que ha ressorgit aprofitant la gravetat de la situació. Sembla que el desmantellament dels drets laborals no és suficient i l’atac ha emprès una direcció paral·lela cap al cor del mercat de treball: el salari.</p>
 <p>La nova bandera neoliberal en política laboral és la vinculació dels salaris a la productivitat deslligant-los de l’increment de preus. Això significarà que els augments de productivitat es repartiran entre les treballadores i el capital i tot l’augment de preus anirà directament a la butxaca de l’empresari. Considerant que entre 1997 i 2007 l’Index de Preus al Consum (IPC) va créixer un 38,8% i la productivitat tan sols un 5,3% (segons l’OCDE), podem fer-nos una idea de les conseqüències que aquesta mesura tindrà per a la classe treballadora en la lluita per la repartició de la renda generada pel conjunt de l’economia. I al mateix temps, ens ajuda a comprendre la insistència per part del capital de portar a terme com més aviat millor l’aplicació d’aquesta proposta.</p>
 <p>Sorprèn la necessitat d’haver de recordar constantment que la fixació dels salaris a l’evolució dels preus únicament garanteix l’estabilitat del poder adquisitiu de les treballadores. Sota aquest acord, els salaris reals no creixen. Ara bé, si amb un cost salarial estable l’economia és capaç de produir una major quantitat de bens i serveis, és a dir, augmenta la productivitat, la venda de tota aquesta producció extra beneficiarà exclusivament l’excedent empresarial. Una conseqüència directa serà que del pastís de la riquesa total del país, el tros que correspon a les rendes del treball disminuirà en contraposició a les rendes del capital. Per tant, per a què el repartiment de la renda no es modifiqui cal que la norma que determina els increments salarials es vinculi tant a l’increment de preus com a l’increment de la productivitat. No cal dir que aquesta norma no corregeix la situació d’injustícia en la distribució de la renda sota la lògica d’explotació capitalista, únicament la mantindria invariable.</p>

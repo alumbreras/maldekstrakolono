@@ -3,6 +3,10 @@ layout: post
 title: 'Entrevista a Anguita: sobre IU, el 15-M, e IU con el 15-M'
 date: 2011-06-13 11:45:55.000000000 +02:00
 type: recorte
+autor: "Julio Anguita"
+obra: "El 15-M puede ser el hervor que le falta a la izquierda"
+fuente: "Público, junio 2011"
+fuente_url: "http://www.publico.es/espana/381545/el-15-m-puede-ser-el-hervor-que-le-falta-a-la-izquierda"
 categories:
 - política
 tags:

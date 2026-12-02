@@ -3,6 +3,10 @@ layout: post
 title: Comunismo sin partidos de masas
 date: 2011-12-09 11:41:42.000000000 +01:00
 type: recorte
+autor: "Joaquín Miras y Joan Tafalla"
+obra: "Dilemas del comunismo a caballo entre dos épocas"
+fuente: "El Viejo Topo, enero 2002"
+fuente_url: "http://www.profesionalespcm.org/docs/comunismo2epocas.html"
 categories:
 - política
 tags:
@@ -12,11 +16,6 @@ tags:
 - Partido
 temas: [marxismo, izquierda]
 ---
-<p><strong>Título</strong>: Dilemas del comunismo a caballo entre dos épocas<br />
-<strong><strong>Autores</strong>: </strong>Joaquin Miras, Joan Tafalla<strong><br />
-<strong>Publicación</strong>: </strong>El Viejo Topo, enero 2002<br />
-<strong>Fuente: </strong><a href="http://www.profesionalespcm.org/docs/comunismo2epocas.html">http://www.profesionalespcm.org/docs/comunismo2epocas.html<br />
-</a></p>
 <p><em>PD</em>: lo que sigue es un extracto de un artículo que recomiendo leer entero</p>
 <p><em>PPD</em>: añado la nueva etiqueta #VIAssembleaEUiA, etiqueta <em>twittera</em> propuesta por algunos compañeros para el proceso de elaboración y debate previo a la VI Assemblea d'EUiA (que tendrá lugar en primavera). Aunque escrito en 2002, los elementos que analiza me parecen de total actualidad.</p>
 <hr size="1" noshade="noshade" />
