@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Declaración de Alexis Tsipras (Syriza)
+title: "Declaración tras las elecciones griegas de mayo de 2012"
 type: manifiesto
 autor: "Alexis Tsipras (Syriza)"
 fuente: "comunicado, mayo 2012"

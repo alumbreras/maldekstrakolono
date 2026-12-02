@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 'Marxismos: continuidad y discontinuidad en el cambio de siglo (Fernández Buey)'
+title: "Marxismos: continuidad y discontinuidad en el cambio de siglo"
 type: recorte
 autor: "Francisco Fernández Buey"
 fuente: "Pasajes, n.º 16, 2005"

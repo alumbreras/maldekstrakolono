@@ -1,7 +1,6 @@
 ---
 layout: post
-title: 'Diálogos montalbanianos: Carvalho y Paco Leveder sobre el asesinato de...
-  ¿Carrillo?'
+title: "Carvalho y Paco Leveder sobre el asesinato de... ¿Carrillo?"
 type: recorte
 autor: "Manuel Vázquez Montalbán"
 fuente: "Asesinato en el Comité Central, 1981"

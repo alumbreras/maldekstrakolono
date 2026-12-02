@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Manuel Sacristán sobre el 23-F y la izquierda
+title: "Sobre el 23-F y la izquierda"
 date: 2012-02-23 11:15:11.000000000 +01:00
 type: recorte
 autor: "Manuel Sacristán"

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Por un reférendum sobre el plan de ajuste
+title: "Por un referéndum sobre el plan de ajuste"
 type: manifiesto
 autor: "Partido Obrero Revolucionario (Cuarta Internacional)"
 obra: "¡Referéndum sobre el plan de ajuste YA! ¡No a un gobierno de unidad nacional!"

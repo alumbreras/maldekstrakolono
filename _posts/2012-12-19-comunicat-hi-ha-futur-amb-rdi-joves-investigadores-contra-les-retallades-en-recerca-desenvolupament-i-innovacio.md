@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Comunicat "Hi ha futur amb R+D+I". Joves investigadores contra les retallades EN R+D+I"
+title: "Comunicat «Hi ha futur amb R+D+I»: joves investigadors contra les retallades"
 type: manifiesto
 autor: "D-Recerca (Federación de Jóvenes Investigadores)"
 fuente: "comunicado, diciembre 2012"

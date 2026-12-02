@@ -1,9 +1,8 @@
 ---
 layout: post
-title: 'Josep Fontana: "Más allá de la crisis"'
+title: "Más allá de la crisis"
 type: recorte
 autor: "Josep Fontana"
-obra: "Más allá de la crisis"
 fuente: "IV Jornadas de Debate sobre la Crisis, 2012"
 categories:
 - política

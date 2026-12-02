@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 'Entrevista a Anguita: sobre IU, el 15-M, e IU con el 15-M'
+title: "Entrevista sobre IU, el 15-M, e IU con el 15-M"
 date: 2011-06-13 11:45:55.000000000 +02:00
 type: recorte
 autor: "Julio Anguita"

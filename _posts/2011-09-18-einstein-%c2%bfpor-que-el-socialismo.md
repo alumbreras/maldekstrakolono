@@ -1,10 +1,9 @@
 ---
 layout: post
-title: 'Einstein: ¿Por qué el socialismo?'
+title: "¿Por qué el socialismo?"
 date: 2011-09-18 12:57:56.000000000 +02:00
 type: recorte
 autor: "Albert Einstein"
-obra: "¿Por qué el socialismo?"
 fuente: "Monthly Review, mayo 1949"
 categories:
 - política

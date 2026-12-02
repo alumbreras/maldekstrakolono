@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Prescripciones no farmacológicas del Dr. Toni Barbarà
+title: "Prescripciones no farmacológicas"
 date: 2010-08-10 16:05:29.000000000 +02:00
 type: recorte
 autor: "Toni Barbarà"
