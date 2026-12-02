@@ -3,7 +3,7 @@ layout: post
 title: Aquí iba un artículo sobre inmigración
 date: 2010-02-07 20:46:03.000000000 +01:00
 type: minor
-published: true
+published: false
 status: publish
 categories:
 - badalona
