@@ -1,29 +1,8 @@
 ---
 layout: default
 title: La Maldekstra Kolono
-bio_version: "2018"
+bio_version: "2026"
 ---
-
-Comunista mientras haya hambre, robespierista mientras haya monarquía.
-
-Afiliado a la CGT, porque un día llegó a mi casa -no sé cómo- un ejemplar 
-de su periódico donde explicaban con mucha claridad la reforma laboral 
-que se estaba cociendo con el consentimiento de CCOO y UGT. 
-Con el tiempo aprendí lo que son los intereses creados, 
-y entendí que no se puede cambiar el sistema utilizando los métodos del sistema: 
-es como intentar volar estirándote de los cordones. Más tarde vi en Gödel 
-la demostración matemática de mi sospecha. Bajo este razonamiento hubiera 
-sido coherente afiliarme a la CNT, y no a una escisión que ha "entrado" en el sistema. 
-Elegí la CGT porque era el más grande de los pequeños. En ese momento me pareció una buena idea.
-
-Ingeniero en Telecomunicaciones, ex-Telefónico, estudié filosofía un año en un intento de ser más listo 
-pero lo tuve que dejar porque me gustaba demasiado. En su lugar, me doctoré
-en Inteligencia Artificial. Trabajo como investigador en Inteligencia Artificial en Francia. 
-Hasta que el gobierno decida que un investigador es más útil que un soldado, 
-escribo este blog desde Toulouse, [capital del exilio republicano](http://www.toulouserepublicana.com).
-
-Como tres veces al día, igual que un tercio de la población mundial, y 
-nunca he tomado homeopatía.
 
 ## Sobre este blog
 

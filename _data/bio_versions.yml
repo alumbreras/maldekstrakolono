@@ -2,5 +2,8 @@
   label: "2013–2016"
   url: /bio/2013.html
 - id: "2018"
-  label: "2018–hoy"
+  label: "2018–2026"
+  url: /bio/2018.html
+- id: "2026"
+  label: "2026–hoy"
   url: /bio.html
