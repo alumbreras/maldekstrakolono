@@ -3,7 +3,7 @@ layout: post
 title: 'CEOE: mi partido'
 date: 2012-03-31 16:22:50.000000000 +02:00
 type: minor
-published: true
+published: false
 status: publish
 categories:
 - política
