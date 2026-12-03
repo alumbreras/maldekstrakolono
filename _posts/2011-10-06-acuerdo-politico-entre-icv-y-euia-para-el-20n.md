@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: Acuerdo político entre ICV y EUiA para el 20N
 date: 2011-10-06 11:14:05.000000000 +02:00
 type: minor
