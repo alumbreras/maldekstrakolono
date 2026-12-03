@@ -4,5 +4,14 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', '{{ site.google_analytics }}');
+  {% capture cg %}{% if page.layout == "post" %}{{ page.type | default: "articulo" }}{% elsif page.url == "/" or page.url == "/index.html" %}portada{% elsif page.url contains "recortes" %}indice_recortes{% elsif page.url contains "bio" %}bio{% else %}otra{% endif %}{% endcapture %}
+  var gaCfg = { content_group: {{ cg | strip | jsonify }} };
+  // Tráfico interno: abrir una vez la web con ?internal=1 en cada navegador (?internal=0 lo quita).
+  // GA4 lo descarta con el filtro de datos «Internal Traffic» (traffic_type = internal).
+  try {
+    if (/[?&]internal=1\b/.test(location.search)) localStorage.setItem('ga-internal', '1');
+    if (/[?&]internal=0\b/.test(location.search)) localStorage.removeItem('ga-internal');
+    if (localStorage.getItem('ga-internal') === '1') gaCfg.traffic_type = 'internal';
+  } catch (e) {}
+  gtag('config', '{{ site.google_analytics }}', gaCfg);
 </script>

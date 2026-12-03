@@ -1,5 +1,6 @@
 title: "La Maldekstra Kolono"
 encoding: utf-8
+description: "Artículos y recortes sobre política y sociedad, de Alberto Lumbreras."
 
 # Build settings
 markdown: kramdown
@@ -27,6 +28,7 @@ exclude: [
 plugins:
   - jekyll-redirect-from
   - jekyll-feed
+  - jekyll-sitemap
   
 google_analytics: G-9CCTYLGEN1
 
