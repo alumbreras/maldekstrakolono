@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: "¿ONG? A mí mablas más sinsillo"
 date: 2010-08-17 18:07:21.000000000 +02:00
 type: minor
